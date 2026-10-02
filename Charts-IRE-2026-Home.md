@@ -131,3 +131,123 @@ flowchart LR
 
     linkStyle default stroke:#BDBDBD,stroke-width:1.5px;
 ```
+--
+# Declarations and recommendations
+
+```mermaid
+flowchart LR
+
+    A["Declarations,<br/>Recommendations<br/>and Guidelines"]
+
+    A --> OS["Open<br/>Science"]
+    A --> OE["Open<br/>Education"]
+    A --> AI["AI &<br/>Innovation"]
+    A --> OPS["Open<br/>Solutions"]
+
+    %% Open Science
+    OS --> OS1["Budapest Open<br/>Access Initiative<br/>(2002)"]
+    OS1 --> OS2["Amsterdam Call<br/>for Action on<br/>Open Science<br/>(2016)"]
+    OS2 --> OS3["UNESCO Open<br/>Science Recommendation<br/>(2021)"]
+    OS3 --> OS4["Barcelona Declaration<br/>on Open Research<br/>Information (2024)"]
+
+    %% Open Education
+    OE --> OE1["UNESCO Paris<br/>OER Declaration<br/>(2012)"]
+    OE1 --> OE2["UNESCO Ljubljana<br/>OER Action Plan<br/>(2017)"]
+    OE2 --> OE3["UNESCO Recommendation<br/>on OER (2019)"]
+    OE3 --> OE4["UNESCO Dubai<br/>Declaration on<br/>OER (2024)"]
+
+    %% AI & Innovation
+    AI --> AI1["Incheon Education<br/>2030 Declaration<br/>(2014)"]
+    AI1 --> AI2["UNESCO Beijing<br/>Declaration on AI<br/>and Education (2019)"]
+    AI2 --> AI3["UNESCO AI and Education:<br/>Guidance for Policymakers<br/>(2023)"]
+
+    %% Open Solutions
+    OPS --> OP1["UN Global Digital<br/>Compact (2024)"]
+    OP1 --> OP2["UN Digital<br/>Public Goods (2024)"]
+    OP2 --> OP3["UN Roadmap for<br/>Digital Cooperation<br/>(2024)"]
+    OP3 --> OP4["UNESCO The<br/>Right to Know<br/>(2026)"]
+
+    classDef root fill:#FFF4D6,stroke:#C9A227,color:#333;
+    classDef science fill:#FCE8E6,stroke:#D9D9D9,color:#333;
+    classDef education fill:#E8F5EE,stroke:#D9D9D9,color:#333;
+    classDef ai fill:#EAF2FF,stroke:#D9D9D9,color:#333;
+    classDef solutions fill:#F8E9E2,stroke:#D9D9D9,color:#333;
+
+    classDef scienceItem fill:#FAFAFA,stroke:#D9D9D9,color:#444;
+    classDef educationItem fill:#FAFAFA,stroke:#D9D9D9,color:#444;
+    classDef aiItem fill:#FAFAFA,stroke:#D9D9D9,color:#444;
+    classDef solutionsItem fill:#FAFAFA,stroke:#D9D9D9,color:#444;
+
+    class A root;
+
+    class OS science;
+    class OE education;
+    class AI ai;
+    class OPS solutions;
+
+    class OS1,OS2,OS3,OS4 scienceItem;
+    class OE1,OE2,OE3,OE4 educationItem;
+    class AI1,AI2,AI3 aiItem;
+    class OP1,OP2,OP3,OP4 solutionsItem;
+
+    linkStyle default stroke:#999,stroke-width:1.5px;
+```
+
+## Option 2
+
+```mermaid
+flowchart LR
+
+    A["Declarations,<br/>Recommendations<br/>and Guidelines"]
+
+    A --> OS["Open<br/>Science"]
+    A --> OE["Open<br/>Education"]
+    A --> AI["AI &amp;<br/>Innovation"]
+    A --> OPS["Open<br/>Solutions"]
+
+    %% Open Science
+    OS --> OS1["Budapest Open<br/>Access Initiative<br/>(2002)"]
+    OS1 --> OS2["Amsterdam Call<br/>for Action on<br/>Open Science<br/>(2016)"]
+    OS2 --> OS3["UNESCO Open<br/>Science Recommendation<br/>(2021)"]
+    OS3 --> OS4["Barcelona Declaration<br/>on Open Research<br/>Information (2024)"]
+
+    %% Open Education
+    OE --> OE1["UNESCO Paris<br/>OER Declaration<br/>(2012)"]
+    OE1 --> OE2["UNESCO Ljubljana<br/>OER Action Plan<br/>(2017)"]
+    OE2 --> OE3["UNESCO Recommendation<br/>on OER (2019)"]
+    OE3 --> OE4["UNESCO Dubai<br/>Declaration on<br/>OER (2024)"]
+
+    %% AI & Innovation
+    AI --> AI1["Incheon Education<br/>2030 Declaration<br/>(2014)"]
+    AI1 --> AI2["UNESCO Beijing<br/>Declaration on AI<br/>and Education (2019)"]
+    AI2 --> AI3["UNESCO AI and Education:<br/>Guidance for Policymakers<br/>(2023)"]
+
+    %% Open Solutions
+    OPS --> OP1["UN Global Digital<br/>Compact (2024)"]
+    OP1 --> OP2["UN Digital<br/>Public Goods (2024)"]
+    OP2 --> OP3["UN Roadmap for<br/>Digital Cooperation<br/>(2024)"]
+    OP3 --> OP4["UNESCO The<br/>Right to Know<br/>(2026)"]
+
+    %% Cross-cutting relationship
+    OE4 <--> OP4
+
+    %% Styles
+    classDef root fill:#F7EFCF,stroke:#C9A227,color:#333;
+    classDef science fill:#EFDCDC,stroke:#D0D0D0,color:#333;
+    classDef education fill:#DDE8E0,stroke:#D0D0D0,color:#333;
+    classDef ai fill:#DCE3EF,stroke:#D0D0D0,color:#333;
+    classDef solutions fill:#E9DFD8,stroke:#D0D0D0,color:#333;
+
+    classDef item fill:#F5F5F5,stroke:#D0D0D0,color:#333;
+
+    class A root;
+    class OS science;
+    class OE education;
+    class AI ai;
+    class OPS solutions;
+
+    class OS1,OS2,OS3,OS4,OE1,OE2,OE3,OE4,AI1,AI2,AI3,OP1,OP2,OP3,OP4 item;
+
+    linkStyle default stroke:#9A9A9A,stroke-width:1.5px;
+    linkStyle 18 stroke:#4A72C9,stroke-width:2.5px;
+```
