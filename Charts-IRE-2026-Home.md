@@ -1,4 +1,4 @@
-Declarations and values
+## Declarations and values
 
 ```mermaid
 flowchart LR
@@ -42,7 +42,56 @@ class H,F,W,T,AC,PR,IN value;
  
 linkStyle default stroke:#BDBDBD,stroke-width:1.5px;
 ```
+--
+Option 2
 
+```mermaid
+flowchart LR
+
+    MD["Montreal Declaration"]
+    AP["Asilomar Principles"]
+    EU["EU Trustworthy AI"]
+    UNESCO["UNESCO Recommendation<br/>on the Ethics of AI"]
+    IEEE["IEEE Global Initiative"]
+    AIP["AI for People"]
+
+    C["Shared Responsible<br/>AI Values"]
+
+    HA["Human Agency"]
+    FJ["Fairness & Justice"]
+    WB["Wellbeing"]
+    TR["Transparency"]
+    AC["Accountability"]
+    PR["Privacy"]
+    IN["Inclusiveness"]
+
+    MD --> C
+    AP --> C
+    EU --> C
+    UNESCO --> C
+    IEEE --> C
+    AIP --> C
+
+    C --> HA
+    C --> FJ
+    C --> WB
+    C --> TR
+    C --> AC
+    C --> PR
+    C --> IN
+
+    %% Styles
+
+    classDef declarations fill:#DDE8E0,stroke:#D0D0D0,color:#333;
+    classDef centre fill:#F7EFCF,stroke:#C9A227,color:#333,stroke-width:1.5px;
+    classDef values fill:#E8DFF5,stroke:#D0D0D0,color:#333;
+
+    class MD,AP,EU,UNESCO,IEEE,AIP declarations;
+    class C centre;
+    class HA,FJ,WB,TR,AC,PR,IN values;
+
+    linkStyle default stroke:#9A9A9A,stroke-width:1.5px;
+```
 -- 
 ## Data justice flowchart
 
